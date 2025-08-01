@@ -11,13 +11,13 @@ $(document).ready(function () {
         event.preventDefault()
         var name = $(this).children('[name=name]').val()
         var price = $(this).children('[name=price]').val()
-        $('tbody').append('<tr>' +
-        '<td class="name">' + name + '</td>' +
-        '<td class="pricePerLB"> <input type="number" value="' + price + '"/></td>' + 
-        '<td class="quantity"> <input type="number" value="' + 0 + '"+/> ' +
-        '<button class="btn btn-light btn-sm cancel" id="cancelItem">cancel</button>' +
+        $('tbody').append('<tr class="item">' +
+        '<td class="name text">' + name + '</td>' +
+        '<td class="pricePerLB"> <input class="input" type="number" value="' + price + '"/></td>' + 
+        '<td class="quantity"> <input class="input" type="number" value="' + 0 + '"+/> ' +
+        '<button class="btn btn-light btn-sm cancel buttons" id="cancelItem">cancel</button>' +
         '</td>' +
-        '<td class="totalItemPrice"></td>' +
+        '<td class="totalItemPrice text"></td>' +
         '</tr>');
         updatePrices()
         $(this).children('[name=name]').val('')

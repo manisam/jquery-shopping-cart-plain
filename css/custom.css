@@ -1,0 +1,71 @@
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: #7EC855;
+  font-family: 'Roboto', sans-serif;
+}
+
+.title {
+  height: 60px;
+  border-bottom: 1px solid #E1E8EE;
+  padding: 20px 30px;
+  color: #5E6977;
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.tableHeader {
+  height: 60px;
+  border-bottom: 1px solid #E1E8EE;
+  padding: 20px 30px;
+  color: #5E6977;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.text {
+  height: 60px;
+  border-bottom: 1px solid #E1E8EE;
+  padding: 20px 30px;
+  color: #5E6977;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.item {
+  padding: 20px 30px;
+  height: 120px;
+}
+
+.buttons {
+  position: relative;
+  padding-top: 10px;
+  margin-right: 60px;
+  color: #5E6977;
+}
+
+.total {
+  font-weight: 300;
+  margin-top: 8px;
+  color: #5E6977;
+}
+
+.input {
+  border-color: #007bff; /* Changes border color on focus */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Adds a subtle shadow on focus */
+  outline: none; /* Removes default browser outline */
+}
+
+.input[type="text"]:hover {
+  border-color: #999; /* Changes border color on hover */
+}
+
+input::placeholder {
+  color: #999; /* Styles the placeholder text color */
+  font-style: italic; /* Makes placeholder text italic */
+}
+
+input[type="submit"]:hover {
+  background-color: #218838; /* Darker green on hover */
+}

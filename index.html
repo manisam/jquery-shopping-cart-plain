@@ -18,54 +18,54 @@
     <link href="css/custom.css" rel="stylesheet">
   </head>
 <div class="container">
-      <h1 class="text-center my-4">Shopping Cart</h1>
+      <h1 class="text-center my-4 title">Shopping Cart</h1>
       <div class="row">
         <div class="col-12">
           <table class="table table-responsive">
             <thead>
               <tr>
-                <th scope="col">Items</th>
-                <th scope="col">Price/lb ($)</th>
-                <th scope="col">QTY(lbs)</th>
-                <th scope="col">Total Item Price ($)</th>
+                <th scope="col" class="tableHeader">Items</th>
+                <th scope="col" class="tableHeader">Price/lb ($)</th>
+                <th scope="col" class="tableHeader">QTY(lbs)</th>
+                <th scope="col" class="tableHeader">Total Item Price ($)</th>
                 <th scope="col"></th>
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td class="name">Cheese</td>
-                <td class="pricePerLB"> <input type="number" value="20"/></td>
-                <td class="quantity"> <input type="number" value="50"/>
-                    <button class="btn btn-light btn-sm cancel" id="cancelItem">cancel</button>
+              <tr class="item">
+                <td class="name text">Cheese</td>
+                <td class="pricePerLB"> <input class="input" type="number" value="20"/></td>
+                <td class="quantity"> <input class="input" type="number" value="50"/>
+                    <button class="btn btn-light btn-sm cancel buttons" id="cancelItem">cancel</button>
                 </td>
-                <td class="totalItemPrice"></td>
+                <td class="totalItemPrice text"></td>
               </tr>
-              <tr>
-                <td class="name">Butter</td>
-                <td class="pricePerLB"> <input type="number" value="20"/></td>
-                <td class="quantity"> <input type="number" value="50"/>
-                    <button class="btn btn-light btn-sm cancel" id="cancelItem">cancel</button>
+              <tr class="item">
+                <td class="name text">Butter</td>
+                <td class="pricePerLB"> <input class="input" type="number" value="20"/></td>
+                <td class="quantity"> <input class="input" type="number" value="50"/>
+                    <button class="btn btn-light btn-sm cancel buttons" id="cancelItem">cancel</button>
                 </td>
-                <td class="totalItemPrice"></td>
+                <td class="totalItemPrice text"></td>
               </tr>
-              <tr>
-                <td class="name">Tofu</td>
-                <td class="pricePerLB"> <input type="number" value="20"/></td>
-                <td class="quantity"> <input type="number" value="50"/>
-                    <button class="btn btn-light btn-sm cancel" id="cancelItem">cancel</button>
+              <tr class="item">
+                <td class="name text">Tofu</td>
+                <td class="pricePerLB"> <input class="input" type="number" value="20"/></td>
+                <td class="quantity"> <input class="input" type="number" value="50"/>
+                    <button class="btn btn-light btn-sm cancel buttons" id="cancelItem">cancel</button>
                 </td>
-                <td class="totalItemPrice"></td>  
+                <td class="totalItemPrice text"></td>  
               </tr>
             </tbody>
           </table>
         </div>
         <form class="col-12 mt-2 mb-4" id="addItem">
-          <input class="col-12" name="name" type="text" placeholder="Item Name" required/>
-          <input class="col-12" name="price" type="number" placeholder="Price/lb"/>
+          <input class="col-12 input" name="name" type="text" placeholder="Item Name" required/>
+          <input class="col-12 input" name="price" type="number" placeholder="Price/lb"/>
           <button class="btn btn-primary btn-sm">add item</button>
         </form>
 
-        <div class="col-12 col-md-6">
+        <div class="col-12 col-md-6 total">
           <h3>Total Price: $ <span id="totalCartValue"></span></h3>
         </div>
       </div>
